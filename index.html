@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>SPBU Simulator: Shift Malam</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./three.module.js"}}</script></head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden><div id="stat"></div><div id="order"></div><div id="hint"></div><div id="cross">+</div>
+<div id="joy"><i></i></div><div id="btns"><button id="pause">Pause</button><button id="run">Lari</button><button id="act">Aksi</button></div></div>
+<div id="panel" class="box" hidden></div>
+<div id="menu" class="box"><h1>SPBU Simulator<small>Shift Malam, Yogyakarta</small></h1><p id="load">Memuat model…</p>
+<button id="start" disabled>Mulai Game</button><button id="set">Pengaturan</button><button id="how">Cara Bermain</button>
+<div id="pSet" hidden>Grafis: <button data-q="0">Low</button><button data-q="1">Medium</button><button data-q="2">High</button></div>
+<div id="pHow" hidden>Dekati kendaraan → Aksi → pilih BBM & nominal. Ambil nozzle di pompa → pasang di tangki (titik kuning) → <b>tahan</b> Aksi untuk mengisi, lepas saat pas → kembalikan nozzle → tagih pembayaran.<br>HP: joystick kiri, geser kanan. PC: WASD, mouse, E, Shift, Esc.</div></div>
+<div id="rot">Putar HP ke mode landscape</div>
+<script>addEventListener('error',e=>{var f=e.target.src||e.filename||'';document.getElementById('load').textContent='Gagal memuat '+f.split('/').pop()+'. Pastikan semua file sudah diunggah.'},true)</script>
+<script type="module" src="game.js"></script></body></html>
